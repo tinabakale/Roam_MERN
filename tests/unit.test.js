@@ -1,0 +1,18 @@
+import test from 'node:test';
+import assert from 'node:assert/strict';
+import {bookingData,reviewData,calculateTotal,email,password,imageUrl,required} from '../server/validators.js';
+const today='2030-01-10';
+test('TC01 valid booking',()=>assert.deepEqual(bookingData({travelDate:'2030-02-01',travelers:2},today),{travelDate:'2030-02-01',travelers:2}));
+test('TC02 same-day travel accepted',()=>assert.equal(bookingData({travelDate:today,travelers:1},today).travelDate,today));
+test('TC03 past date rejected',()=>assert.throws(()=>bookingData({travelDate:'2030-01-09',travelers:1},today),/date/));
+test('TC04 impossible date rejected',()=>assert.throws(()=>bookingData({travelDate:'2030-02-30',travelers:1},today),/date/));
+test('TC05 invalid traveler counts rejected',()=>{for(const travelers of [0,-1,1.2,101,'abc',''])assert.throws(()=>bookingData({travelDate:today,travelers},today),/travelers/);});
+test('TC06 total calculated accurately',()=>assert.equal(calculateTotal(4998.8,2),9997.6));
+test('TC07 valid review',()=>assert.deepEqual(reviewData({rating:'5',comment:' Great trip! '}),{rating:5,comment:'Great trip!'}));
+test('TC08 invalid review rating',()=>{for(const rating of [0,6,2.5,'abc'])assert.throws(()=>reviewData({rating,comment:'Good'}),/rating/);});
+test('TC09 empty review rejected',()=>assert.throws(()=>reviewData({rating:3,comment:'  '}),/Review/));
+test('TC10 email normalized',()=>assert.equal(email(' Tina@Example.com '),'tina@example.com'));
+test('TC11 invalid email rejected',()=>assert.throws(()=>email('invalid'),/email/i));
+test('TC12 password minimum enforced',()=>assert.throws(()=>password('123'),/Password/));
+test('TC13 safe image URL validation',()=>{assert.equal(imageUrl('https://example.com/x.jpg'),'https://example.com/x.jpg');assert.throws(()=>imageUrl('javascript:alert(1)'),/URL/);});
+test('TC14 blank required fields rejected',()=>assert.throws(()=>required('  ','Name'),/Name/));

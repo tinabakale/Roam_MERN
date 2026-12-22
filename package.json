@@ -1,0 +1,7 @@
+{
+ "name":"roam-tourist-guide-mern","version":"1.0.0","private":true,"type":"module",
+ "scripts":{"dev":"node scripts/dev.mjs","server":"node server/index.js","client":"vite","build":"vite build","start":"node server/index.js","seed":"node server/seed.js","test":"node --test tests/unit.test.js","test:integration":"node --test tests/integration.test.js"},
+ "engines":{"node":">=20.19.0"},
+ "dependencies":{"bcryptjs":"^3.0.2","dotenv":"^16.4.7","express":"^4.21.2","jsonwebtoken":"^9.0.2","mongoose":"^8.12.1","react":"^19.0.0","react-dom":"^19.0.0","react-router-dom":"^7.3.0"},
+ "devDependencies":{"vite":"^6.2.0"}
+}

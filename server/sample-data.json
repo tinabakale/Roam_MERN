@@ -1,0 +1,92 @@
+[
+  {
+    "name": "Goa",
+    "location": "Goa, India",
+    "description": "Relax on sandy beaches and enjoy coastal sightseeing.",
+    "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/1/13/Palolem_Beach_India.jpg",
+    "credit": "Martin Frey / Wikimedia Commons / Public domain",
+    "source": "https://commons.wikimedia.org/wiki/File:Palolem_Beach_India.jpg",
+    "package": {
+      "name": "Goa Beach Escape",
+      "description": "Beach visits, sightseeing and sunset cruises.",
+      "duration": "3 Days, 2 Nights",
+      "price": 4998.8,
+      "isAvailable": true
+    }
+  },
+  {
+    "name": "Agra",
+    "location": "Uttar Pradesh, India",
+    "description": "Explore the Taj Mahal, Agra Fort and Mughal heritage.",
+    "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/4/45/Complete_Taj_Mahal.jpg",
+    "credit": "Fioselvan / Wikimedia Commons / CC BY-SA 4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Complete_Taj_Mahal.jpg",
+    "package": {
+      "name": "Agra Heritage Tour",
+      "description": "Taj Mahal, Agra Fort and local markets.",
+      "duration": "2 Days, 1 Night",
+      "price": 3999.0,
+      "isAvailable": true
+    }
+  },
+  {
+    "name": "Jaipur",
+    "location": "Rajasthan, India",
+    "description": "Discover royal palaces, forts and colourful bazaars.",
+    "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/6/6c/Hawa_Mahal_in_Jaipur%2C_Rajasthan.jpg",
+    "credit": "LakshayDhiman14 / Wikimedia Commons / CC BY-SA 4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Hawa_Mahal_in_Jaipur%2C_Rajasthan.jpg",
+    "package": {
+      "name": "Royal Jaipur Experience",
+      "description": "Hawa Mahal, Amber Fort and City Palace sightseeing.",
+      "duration": "3 Days, 2 Nights",
+      "price": 6999.0,
+      "isAvailable": true
+    }
+  },
+  {
+    "name": "Munnar",
+    "location": "Kerala, India",
+    "description": "Enjoy green tea plantations, misty hills and scenic viewpoints.",
+    "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/9/9d/Tea_plantation_in_Munnar.jpg",
+    "credit": "Jakub Michankow / Wikimedia Commons / CC BY 2.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Tea_plantation_in_Munnar.jpg",
+    "package": {
+      "name": "Munnar Nature Retreat",
+      "description": "Tea gardens, waterfalls and hill station sightseeing.",
+      "duration": "4 Days, 3 Nights",
+      "price": 8499.0,
+      "isAvailable": true
+    }
+  },
+  {
+    "name": "Mysuru",
+    "location": "Karnataka, India",
+    "description": "Discover royal architecture, gardens and local culture.",
+    "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/9/93/Mysore_Palace%2C_Mysuru%2C_Karnataka%2C_India.jpg",
+    "credit": "Naveen R Gowda / Wikimedia Commons / CC BY-SA 4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Mysore_Palace%2C_Mysuru%2C_Karnataka%2C_India.jpg",
+    "package": {
+      "name": "Mysuru Royal Heritage",
+      "description": "Mysore Palace, Chamundi Hills and Brindavan Gardens.",
+      "duration": "2 Days, 1 Night",
+      "price": 3499.0,
+      "isAvailable": true
+    }
+  },
+  {
+    "name": "Hampi",
+    "location": "Karnataka, India",
+    "description": "Explore ancient monuments, temples and rocky landscapes.",
+    "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/1/11/Hampi_stone_chariot.jpg",
+    "credit": "Hardeep Asrani / Wikimedia Commons / CC0 1.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Hampi_stone_chariot.jpg",
+    "package": {
+      "name": "Hampi Heritage Adventure",
+      "description": "Stone Chariot, temple complexes and heritage walks.",
+      "duration": "3 Days, 2 Nights",
+      "price": 5499.0,
+      "isAvailable": true
+    }
+  }
+]

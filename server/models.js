@@ -1,0 +1,15 @@
+import mongoose from 'mongoose';
+const {Schema,model}=mongoose;
+const ref=(name)=>({type:Schema.Types.ObjectId,ref:name,required:true});
+const str=(max=200)=>({type:String,trim:true,required:true,maxlength:max});
+const opts={timestamps:true};
+export const User=model('User',new Schema({username:str(50),email:{...str(254),lowercase:true,unique:true},passwordHash:{type:String,required:true,select:false},role:{type:String,enum:['user','admin'],default:'user'}},opts));
+export const Destination=model('Destination',new Schema({name:{...str(),unique:true},location:str(),description:str(6000),imageUrl:{type:String,default:''}},opts));
+export const Package=model('Package',new Schema({destination:ref('Destination'),name:{...str(),unique:true},description:str(6000),duration:str(100),price:{type:Number,min:0,required:true},isAvailable:{type:Boolean,default:true}},opts));
+export const Booking=model('Booking',new Schema({user:ref('User'),package:ref('Package'),travelDate:{type:String,required:true},travelers:{type:Number,min:1,max:100,required:true},unitPrice:{type:Number,required:true,min:0},total:{type:Number,required:true,min:0},status:{type:String,enum:['Pending','Confirmed','Cancelled'],default:'Pending'}},opts));
+const reviewSchema=new Schema({user:ref('User'),destination:ref('Destination'),rating:{type:Number,min:1,max:5,required:true,validate:Number.isInteger},comment:str(2000)},opts);
+reviewSchema.index({user:1,destination:1},{unique:true});
+export const Review=model('Review',reviewSchema);
+export const Service=model('Service',new Schema({name:{...str(),unique:true},description:str(3000),icon:{type:String,default:'✦'}},opts));
+export const Photo=model('Photo',new Schema({title:{...str(),unique:true},imageUrl:str(2000),location:str(),credit:{type:String,default:''}},opts));
+export const Contact=model('Contact',new Schema({name:str(),email:str(254),message:str(3000),status:{type:String,enum:['New','Resolved'],default:'New'}},opts));
